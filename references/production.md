@@ -3,3 +3,4 @@
 - Use available hook, image generation, voice, composition, and music tools for their corresponding tasks, with HyperFrames as one option for a timed vertical composition.
 - For Persian narration, use Ravan if available to write natural breath groups, and use targeted pronunciation marks only where a comparison of takes shows they help.
 - Keep caption text separate from the speech script so pronunciation hints stay out of on-screen text.
+- Check the destination’s current safe area, then inspect long and short caption states against the controls on a representative mobile preview.
