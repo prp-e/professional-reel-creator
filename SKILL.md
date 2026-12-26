@@ -7,3 +7,4 @@ description: Create or revise short vertical videos from hook and storyboard thr
 
 - Use the language, voice, delivery style, and visual direction the user specifies for the project.
 - Ask only about missing choices that materially affect the result, and carry forward preferences the user has already established.
+- When the user requests approval first, deliver hook options and a time-coded storyboard, then wait for approval before generating production assets.
