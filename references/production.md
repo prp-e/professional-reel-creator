@@ -7,3 +7,4 @@
 - Use the selected composition workflow, including electronic synthesis when requested, and fit both the arrangement and decay to the full edit, including the closing card.
 - For music-only revisions, align the new mix to the existing cut and retain the original picture stream when the format supports it.
 - Preview the opening, every main scene, the busiest caption, and the closing action before exporting.
+- Verify the exported file decodes, matches the requested dimensions and duration, and carries intelligible narration without clipping or dropped endings.
