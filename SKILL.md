@@ -14,3 +14,4 @@ description: Create or revise short vertical videos from hook and storyboard thr
 - Use the chosen voice workflow and the user-authorized reference for a clone, keeping private reference material out of exports and shared repositories.
 - Build the edit and captions from the final speech timings, then position the captions in the lower readable area above the destination platform’s interface.
 - Reserve a closing beat for the viewer action the user wants, such as a spoken and visible follow invitation that gives a specific reason to follow.
+- Match original music to the requested mood, use arrangement changes at meaningful scene boundaries, and duck the bed beneath speech.
