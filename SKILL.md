@@ -16,3 +16,4 @@ description: Create or revise short vertical videos from hook and storyboard thr
 - Reserve a closing beat for the viewer action the user wants, such as a spoken and visible follow invitation that gives a specific reason to follow.
 - Match original music to the requested mood, use arrangement changes at meaningful scene boundaries, and duck the bed beneath speech.
 - Apply [Production and verification](references/production.md) when producing or revising a reel with narration, captions, or a soundtrack.
+- Deliver the verified video plus any requested cover, audio, caption copy, or hashtags.
