@@ -11,3 +11,4 @@ description: Create or revise short vertical videos from hook and storyboard thr
 - Offer three hook options with different angles, and recommend the one that best connects the opening shot to the payoff.
 - Use a concrete example across the scenes and show changes through images, actions, or comparisons that teach alongside the narration.
 - Use an available image generator for original scene artwork and cover imagery when appropriate, and typeset any on-screen copy separately for legibility.
+- Use the chosen voice workflow and the user-authorized reference for a clone, keeping private reference material out of exports and shared repositories.
