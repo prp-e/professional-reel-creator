@@ -1,3 +1,4 @@
 # Production and verification
 
 - Use available hook, image generation, voice, composition, and music tools for their corresponding tasks, with HyperFrames as one option for a timed vertical composition.
+- For Persian narration, use Ravan if available to write natural breath groups, and use targeted pronunciation marks only where a comparison of takes shows they help.
