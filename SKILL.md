@@ -9,3 +9,4 @@ description: Create or revise short vertical videos from hook and storyboard thr
 - Ask only about missing choices that materially affect the result, and carry forward preferences the user has already established.
 - When the user requests approval first, deliver hook options and a time-coded storyboard, then wait for approval before generating production assets.
 - Offer three hook options with different angles, and recommend the one that best connects the opening shot to the payoff.
+- Use a concrete example across the scenes and show changes through images, actions, or comparisons that teach alongside the narration.
